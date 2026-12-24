@@ -1,0 +1,9 @@
+# Ra OS build outputs
+build/
+kernel8.img
+*.img
+*.elf
+*.map
+*.dis
+*.ppm
+*.png
